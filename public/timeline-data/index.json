@@ -53,5 +53,14 @@
       "resume: add Open Source section and Syllabus Compliance Review Agent project"
     ],
     "file": "timeline-data/versions/d34e1a38.json"
+  },
+  {
+    "id": "f60c2b59",
+    "prevId": "d34e1a38",
+    "date": "2026-12-15T02:53:28.613Z",
+    "messages": [
+      "resume: tighten bullets, align skills with experience, add open source one-liners"
+    ],
+    "file": "timeline-data/versions/f60c2b59.json"
   }
 ]
