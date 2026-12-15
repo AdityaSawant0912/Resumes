@@ -1,6 +1,7 @@
 import React from 'react';
 import { styled } from 'styled-components';
 import Projects from './Projects';
+import OpenSource from './OpenSource';
 import Hero from './Hero';
 import Summary from './Summary';
 import Education from './Education';
@@ -37,6 +38,7 @@ const Resume = ({ resume }) => {
       <Education education={resume.education} />
       <Work work={resume.work} />
       <Projects projects={resume.projects} />
+      <OpenSource openSource={resume.openSource} />
       <Certificates certificates={resume.certificates} />
       <Publications publications={resume.publications} />
       <Awards awards={resume.awards} />

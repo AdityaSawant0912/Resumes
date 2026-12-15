@@ -39,11 +39,11 @@
       "location": "Buffalo, NY",
       "url": "https://safetyknights.com",
       "highlights": [
-        "Built an internal CRM using TypeScript, JavaScript, React (Next.js), HTML/CSS and PostgreSQL that replaced 5 separate sales and marketing tools, giving a 3-person team one login instead of five.",
-        "Developed a no-code automation engine with REST APIs and webhooks that lets non-engineers build their own sales workflows, cutting ~12 hrs/week of manual CSV exports and data re-entry.",
-        "Integrated the Instantly and Apollo REST APIs to automatically find and merge duplicate leads and keep both tools in sync, so sales reps never contact the same person twice.",
-        "Set up CI/CD with GitHub Actions and Docker that runs 1,000+ automated tests and deploys in about 5 minutes, and moved hosting to DigitalOcean for predictable, fixed monthly costs.",
-        "Used Claude Code with agentic workflows (parallel sub-agents, custom skills and MCP tooling) to plan, build and test features faster, shipping the CRM, automation engine and CI/CD pipeline as a solo developer."
+        "Built an internal sales CRM with TypeScript, JavaScript, React, HTML/CSS and SQL (PostgreSQL) that replaced 5 separate sales and marketing tools, so a 3-person team works from one login instead of five",
+        "Built RESTful APIs, webhooks and Node.js background jobs that pull leads, email results and social media stats into the CRM automatically and merge duplicate contacts. This cut about 12 hours a week of manual data entry, and sales reps never email the same person twice.",
+        "Built automated client reports that show each paying partner what their package delivered, so the team stopped building monthly reports by hand.",
+        "Built role-based logins in TypeScript and Node.js, plus Slack and email alerts sent from a Redis job queue, so each person sees only their own work and hears about new tasks the moment they're assigned.",
+        "Set up CI/CD with Git, GitHub Actions and Docker that runs 1,500+ automated tests on every change and ships updates in about 5 minutes. I used AI coding agents (Claude Code) to deliver as a solo developer."
       ]
     },
     {
@@ -109,42 +109,30 @@
   ],
   "projects": [
     {
-      "name": "Vantage",
-      "description": "Self-hosted TypeScript web analytics library with pluggable queue/store adapters and a client tracker (github.com/AdityaSawant0912/vantage)",
-      "url": "https://vantage.adityasawant.dev",
+      "name": "Syllabus Compliance Review Agent",
+      "description": "Policy-compliance AI agent for UB Academic Services, built in CSE 510: Agentic Engineering",
       "highlights": [
-        "Built an open-source TypeScript web analytics library that works with Redis or PostgreSQL, so teams can track site traffic on their own servers without paying for a third-party tool.",
-        "Built a browser tracker that sends data reliably, even offline, and counts only the time visitors actively view a page, so engagement numbers are accurate."
+        "Built an AI agent using Python, SQL, JavaScript, HTML/CSS and Docker that reads university course syllabi and flags missing or conflicting required policies, so staff only review the problems instead of reading every page by hand.",
+        "Deployed with Docker, Kubernetes, CI/CD and a RESTful API, with every check logged and testable, so the university can trust and audit each result. A person still gives final approval on every syllabus.",
+        "Led AI agent and workflow design on a 4-person team using Git and AI coding tools, and tested the agent against a simple checklist tool. The checklist caught 89% of planted problems and never wrongly approved a bad syllabus. That set the bar the AI had to beat."
       ],
       "keywords": [
-        "Systems Design",
-        "TypeScript",
-        "NodeJS",
-        "Redis",
-        "Postgresql",
-        "BullMQ"
+        "AI Agents",
+        "Python",
+        "SQL",
+        "Docker",
+        "Kubernetes"
       ],
-      "startDate": "2026-08-28",
-      "roles": []
-    },
-    {
-      "name": "Optimus",
-      "description": "Zero-dependency TypeScript feature flag engine with React, Angular & SSR adapters (github.com/AdityaSawant0912/optimus)",
-      "url": "https://optimus.adityasawant.dev",
-      "highlights": [
-        "Built and published an open-source TypeScript feature-flag library on npm, with React and Angular support, so teams can turn features on or off for users without redeploying.",
-        "Added server-side rendering support so pages load with the right features already switched on, and each user sees the same version on every server."
-      ],
-      "keywords": [
-        "Systems Design",
-        "TypeScript",
-        "ReactJS",
-        "AngularJS",
-        "NodeJS"
-      ],
-      "startDate": "2026-08-28",
+      "startDate": "2026-08-15",
+      "endDate": "2026-12-15",
       "roles": []
     }
+  ],
+  "openSource": [
+    { "name": "Herald", "url": "https://herald.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/herald" },
+    { "name": "Vantage", "url": "https://vantage.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/vantage" },
+    { "name": "Optimus", "url": "https://optimus.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/optimus" },
+    { "name": "bro-cli", "url": "https://bro.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/bro-cli" }
   ],
   "skills": [
     {
@@ -174,7 +162,7 @@
       "name": "Databases",
       "level": "",
       "keywords": [
-        "PostgreSQL",
+        "PostgreSQL (Supabase)",
         "MongoDB",
         "MySQL"
       ]

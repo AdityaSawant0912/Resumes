@@ -1,6 +1,7 @@
 import React from 'react';
 import { styled } from 'styled-components';
 import Projects from "./Projects.js";
+import OpenSource from "./OpenSource.js";
 import Hero from "./Hero.js";
 import Summary from "./Summary.js";
 import Education from "./Education.js";
@@ -40,6 +41,8 @@ const Resume = ({
     work: resume.work
   }), /*#__PURE__*/React.createElement(Projects, {
     projects: resume.projects
+  }), /*#__PURE__*/React.createElement(OpenSource, {
+    openSource: resume.openSource
   }), /*#__PURE__*/React.createElement(Certificates, {
     certificates: resume.certificates
   }), /*#__PURE__*/React.createElement(Publications, {
