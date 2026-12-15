@@ -39,10 +39,10 @@
       "location": "Buffalo, NY",
       "url": "https://safetyknights.com",
       "highlights": [
-        "Built an internal sales CRM with TypeScript, JavaScript, React, HTML/CSS and SQL (PostgreSQL) that replaced 5 separate sales and marketing tools, so a 3-person team works from one login instead of five",
-        "Built RESTful APIs, webhooks and Node.js background jobs that pull leads, email results and social media stats into the CRM automatically and merge duplicate contacts. This cut about 12 hours a week of manual data entry, and sales reps never email the same person twice.",
-        "Built automated client reports that show each paying partner what their package delivered, so the team stopped building monthly reports by hand.",
-        "Built role-based logins in TypeScript and Node.js, plus Slack and email alerts sent from a Redis job queue, so each person sees only their own work and hears about new tasks the moment they're assigned.",
+        "Built an internal sales CRM with TypeScript, JavaScript, React, HTML/CSS and SQL (PostgreSQL) that replaced 5 separate sales and marketing tools, so a 3-person team works from one login instead of five.",
+        "Automated lead intake with RESTful APIs, webhooks and Node.js background jobs that pull leads, email results and social media stats into the CRM, merge duplicate contacts and flag people already being contacted before they're added to outreach. This cut about 12 hours a week of manual data entry.",
+        "Replaced manual monthly reports with automated ones showing each partner what their package delivered.",
+        "Secured the CRM with role-based logins in TypeScript and Node.js and added Slack and email alerts from a Redis job queue, so each person sees only their own work and hears about new tasks the moment they're assigned.",
         "Set up CI/CD with Git, GitHub Actions and Docker that runs 1,500+ automated tests on every change and ships updates in about 5 minutes. I used AI coding agents (Claude Code) to deliver as a solo developer."
       ]
     },
@@ -69,7 +69,7 @@
       "highlights": [
         "Built an EHS job board with JavaScript, TypeScript, Node.js, Angular and MongoDB (NoSQL) behind 75+ REST API endpoints, now serving 4,000+  users.",
         "Split the platform into 3 independently deployable apps (Node.js API, Angular consumer site with server-side rendering, admin console) and encrypted stored data with AES-256, so each part can ship and scale on its own.",
-        "Designed a database with location-based search and automatic hourly job expiry so candidates only see open jobs near them.",
+        "Designed a database with location-based search and hourly job expiry so candidates only see open jobs nearby.",
         "Built the candidate application flow (document upload, 5-stage status tracking, 3 automated emails) so employers can review applicants in one place."
       ]
     },
@@ -82,7 +82,7 @@
       "url": "https://www.carwale.com/",
       "highlights": [
         "Maintained a shared library of 70+ React and React Native UI components in TypeScript and JavaScript, used across a site with 80M monthly users, cutting bundle size 10% on key pages.",
-        "Led a dark theme for 60+ React Native components using React Context, letting users switch themes instantly without reloading.",
+        "Led dark mode for 60+ React Native components using React Context, so themes switch instantly with no reload.",
         "Used AI coding tools to cut a two-week migration across 250+ files to 2 days."
       ]
     }
@@ -114,13 +114,14 @@
       "highlights": [
         "Built an AI agent using Python, SQL, JavaScript, HTML/CSS and Docker that reads university course syllabi and flags missing or conflicting required policies, so staff only review the problems instead of reading every page by hand.",
         "Deployed with Docker, Kubernetes, CI/CD and a RESTful API, with every check logged and testable, so the university can trust and audit each result. A person still gives final approval on every syllabus.",
-        "Led AI agent and workflow design on a 4-person team using Git and AI coding tools, and tested the agent against a simple checklist tool. The checklist caught 89% of planted problems and never wrongly approved a bad syllabus. That set the bar the AI had to beat."
+        "Led AI agent and workflow design on a 4-person team using Git and AI coding tools. On unseen syllabi, the agent caught 11 of 12 planted problems and never approved a non-compliant one; a simple checklist caught 9 and approved 1."
       ],
       "keywords": [
         "AI Agents",
         "Python",
         "SQL",
         "Docker",
+        "Kubernetes",
         "Kubernetes"
       ],
       "startDate": "2026-08-15",
@@ -129,10 +130,10 @@
     }
   ],
   "openSource": [
-    { "name": "Herald", "url": "https://herald.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/herald" },
-    { "name": "Vantage", "url": "https://vantage.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/vantage" },
-    { "name": "Optimus", "url": "https://optimus.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/optimus" },
-    { "name": "bro-cli", "url": "https://bro.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/bro-cli" }
+    { "name": "Herald", "url": "https://herald.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/herald", "description": "Storage-agnostic notification library for Node/TypeScript" },
+    { "name": "Vantage", "url": "https://vantage.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/vantage", "description": "Self-hosted TypeScript web analytics library" },
+    { "name": "Optimus", "url": "https://optimus.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/optimus", "description": "Zero-dependency TypeScript feature-flag engine" },
+    { "name": "bro-cli", "url": "https://bro.adityasawant.dev", "github": "https://github.com/AdityaSawant0912/bro-cli", "description": "Cross-shell Rust CLI alias manager" }
   ],
   "skills": [
     {
@@ -142,9 +143,7 @@
         "JavaScript",
         "TypeScript",
         "Python",
-        "Rust",
-        "Java",
-        "C#"
+        "Rust"
       ]
     },
     {
@@ -155,7 +154,8 @@
         "Node.js",
         "Next.js",
         "Angular",
-        "Redux"
+        "Redux",
+        "Flask"
       ]
     },
     {
@@ -164,7 +164,8 @@
       "keywords": [
         "PostgreSQL (Supabase)",
         "MongoDB",
-        "MySQL"
+        "MySQL",
+        "Redis"
       ]
     },
     {
@@ -178,7 +179,8 @@
         "Docker",
         "GCP",
         "OpenShift",
-        "Elasticsearch"
+        "Elasticsearch",
+        "SAML SSO"
       ]
     }
   ]

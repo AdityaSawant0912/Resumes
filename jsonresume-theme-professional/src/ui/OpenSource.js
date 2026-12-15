@@ -5,7 +5,7 @@ import Section from './Section';
 const Grid = styled.div`
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 3px 16px;
+  gap: 5px 16px;
   font-size: 1.4rem;
   margin-bottom: 5px;
 `;
@@ -18,6 +18,10 @@ const Name = styled.span`
 const Link = styled.a`
   color: inherit;
   text-decoration: none;
+`;
+
+const Description = styled.div`
+  font-size: 1.3rem;
 `;
 
 const OpenSource = ({ openSource }) => {
@@ -39,6 +43,7 @@ const OpenSource = ({ openSource }) => {
                 {' '}(Github)
               </Link>
             )}
+            {p.description && <Description className="secondary">{p.description}</Description>}
           </div>
         ))}
       </Grid>
